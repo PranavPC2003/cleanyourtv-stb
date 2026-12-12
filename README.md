@@ -6,7 +6,7 @@ Tested on one of the toughest locked operator boxes (**Reliance Jio `JHSC200v3`*
 
 ---
 
-## Real-TV Screenshots (`JHSC200v3` · Android TV 11)
+## Real-TV Screenshots
 
 | Row 1 · Spotlight Home | Row 1 · Stremio Orbit Backdrop | Row 1 · Netflix Floral Scrim |
 | :---: | :---: | :---: |
