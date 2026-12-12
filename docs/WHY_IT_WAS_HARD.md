@@ -1,6 +1,6 @@
-# Why Indian ISP STBs Aren't Plug-and-Play (Real Dead Ends & Fixes)
+# Why Locked STBs Aren't Plug-and-Play (Real Dead Ends & Fixes)
 
-If you try to run standard Android TV debloat guides (`CleanYourTV`, *Projectivy* tutorials, or generic ADB scripts) on a **Jio STB** or **Airtel Xstream Box**, almost every assumption breaks. Here is the exact journey of what failed in practice — and the root cause behind each fix.
+If you try standard Android TV debloat guides (`CleanYourTV`, *Projectivy* tutorials, or generic ADB scripts) on a **carrier-locked Set-Top Box**, almost every assumption breaks. Using the heavily locked **Jio `JHSC200v3`** (and **Airtel Xstream**) as our real-world testbed, here is what failed in practice — and why decoding the hardest case solves simpler STBs too.
 
 ---
 

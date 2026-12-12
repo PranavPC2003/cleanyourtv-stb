@@ -1,6 +1,6 @@
 # Agent Guardrails (`AGENTS.md`)
 
-Follow these strict rules whenever modifying a Jio STB or Airtel Xstream Box on behalf of the user:
+Follow these strict rules whenever modifying any Android/Google TV Set-Top Box (Jio, Airtel, Skyworth, Technicolor, or generic ISP STB) on behalf of the user:
 
 ## 1. Device Isolation (`-s` Always)
 - Users often tether internet via a USB-connected Android phone while working on the STB over Wi-Fi/Ethernet.
