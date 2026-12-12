@@ -1,0 +1,44 @@
+# Jio STB Safe User-Space Debloat List (JHSC200 / JMSC200)
+# Apply ONLY with `pm disable-user --user 0 <pkg>` (never `pm uninstall`).
+#
+# KEEP ON PURPOSE (disabling breaks Live TV, SSO logins, or the remote):
+#   com.jio.media.jiotvplus           # JioTV+
+#   com.jio.stb.catv                  # Live TV / tuner engine
+#   com.media.jio.sso.stb             # Jio SSO (needed by JioTV+ & JioHotstar)
+#   com.netflix.partnertoken          # Partner auth token
+#   com.jio.remote.btserver           # Bluetooth remote driver
+#   com.jio.universalsetup            # IR power & TV volume keys
+#   com.rjil.jio.stb.commandreceiver  # Remote hotkey events
+#   com.android.app.jio.voiceassist   # Remote voice button (optional)
+
+# Ads, telemetry & logging
+com.jio.stbadservice
+com.jio.systemstats
+com.rjil.podlogservice
+com.rjil.jiostblogservice
+com.jio.adc.aka
+com.jio.adc.embedded
+com.jio.bioscopecontentservice
+
+# Background daemons & task killers
+com.jio.smartmemorymanager
+com.jio.appoptimizer
+com.jio.backgroundscheduler
+com.jio.jiobackgroundscheduler
+com.jio.stb.remotediagnose
+com.jiostb.inactivitytimer
+
+# Preloads & promo screensaver
+com.jio.store
+com.aksys.jiogamepad
+com.jio.screensaver
+
+# Carrier OTA & TR-069 (uncomment ONLY after verifying ADB & CleanYourTV work cleanly)
+# com.iwedia.updateservice
+# com.iwedia.httpupdate
+# com.iwedia.pvodupdateservice
+# com.iwedia.updatercuotaservice
+# com.jio.httpupdate
+# com.jio.usbupdate
+# com.jio.tr069client
+# insight.tr069.client

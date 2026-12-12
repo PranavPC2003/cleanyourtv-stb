@@ -1,0 +1,52 @@
+{
+  "columns": 5,
+  "fill_dock": true,
+  "rows_below_dock": 1,
+  "dock_apps": [
+    "com.jio.media.jiotvplus",
+    "com.stremio.one",
+    "in.startv.hotstar",
+    "com.netflix.ninja",
+    "com.amazon.amazonvideo.livingroom"
+  ],
+  "dock_title": true,
+  "dock_glass": true,
+  "glass_style": "rim",
+  "dock_band": true,
+  "dock_even_padding": true,
+  "ambient_glow": true,
+  "glow_style": "horizon",
+  "app_glow": true,
+  "cinematic_home": true,
+  "cinematic_art": 85,
+  "cinematic_scrim": 45,
+  "cinematic_dots": true,
+  "cinematic_white_focus": false,
+  "focus_overshoot": true,
+  "animations": true,
+  "advanced_effects": true,
+  "dock_opacity": 85,
+  "header_white": true,
+  "clock_glow": true,
+  "app_labels": [
+    "com.jio.media.jiotvplus=JioTV+",
+    "com.stremio.one=Stremio",
+    "in.startv.hotstar=Hotstar",
+    "com.netflix.ninja=Netflix",
+    "com.amazon.amazonvideo.livingroom=Prime Video",
+    "com.github.leonardoxh.f1=F1 TV",
+    "com.jio.yt=YouTube",
+    "com.jio.media.livetv=Live TV",
+    "com.jiotv.sonyliv=SonyLIV",
+    "com.zee5.aosp=ZEE5"
+  ],
+  "app_keys": [
+    "KEYCODE_F14:in.startv.hotstar/com.hotstar.MainActivity",
+    "KEYCODE_F15:com.netflix.ninja",
+    "KEYCODE_F16:com.amazon.amazonvideo.livingroom/com.amazon.ignition.IgnitionActivity",
+    "KEYCODE_F17:com.jio.yt",
+    "KEYCODE_F13:com.jio.media.jiotvplus/com.jio.media.stb.ondemand.patchwall.views.MainActivity",
+    "KEYCODE_SEARCH:com.android.app.jio.voiceassist/.search.modified.ui.MainActivity",
+    "KEYCODE_PROG_RED:com.github.leonardoxh.f1/fr.groggy.racecontrol.tv.ui.MainActivity"
+  ]
+}

@@ -1,0 +1,20 @@
+# Airtel Xstream Box Debloat Template (Technicolor / Android 11)
+# Always dump your exact package list first:
+#   adb -s <AIRTEL_IP>:5555 shell pm list packages -f | sort > airtel_packages.txt
+#
+# KEEP ON PURPOSE (verify exact package names on your firmware before disabling anything):
+#   - Airtel Xstream / Live TV / DVB tuner & smartcard CA packages
+#   - Bluetooth remote RCU & IR drivers
+#   - com.android.tv.settings & core Android system packages
+#
+# STEP 1: Identify your stock launcher:
+#   adb -s <AIRTEL_IP>:5555 shell cmd package resolve-activity --brief -c android.intent.category.HOME
+#
+# STEP 2: Test CleanYourTV BEFORE touching the stock launcher:
+#   adb -s <AIRTEL_IP>:5555 shell am start -n com.gathin.tvhome/.MainActivity
+#
+# STEP 3: Disable ONLY confirmed carrier promo/telemetry/unused apps with:
+#   adb -s <AIRTEL_IP>:5555 shell pm disable-user --user 0 <package.name>
+#
+# STEP 4: Swap Home only after verifying all apps launch cleanly, and keep the restore command ready:
+#   adb -s <AIRTEL_IP>:5555 shell pm enable --user 0 <stock.launcher.package>

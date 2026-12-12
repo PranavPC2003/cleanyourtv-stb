@@ -1,0 +1,7 @@
+*.log
+*.pem
+*.crt
+*.key
+*.apk
+__pycache__/
+.env
